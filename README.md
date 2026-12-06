@@ -17,4 +17,6 @@ I use SQL, Python, and Power BI to explore questions like these: What drove a ch
 
 ## ▸ At my desk
 
-**SQL Server / T-SQL** for sales trends and customer analysis · **Python** for data preparation and quality checks · **Power BI, Power Query, and DAX** for data models and interactive dashboards.
+· **SQL Server / T-SQL** for sales trends and customer analysis 
+· **Python** for data preparation and quality checks 
+· **Power BI, Power Query, and DAX** for data models and interactive dashboards.
