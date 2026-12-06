@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hi, I’m Lê Mạnh Dũng</h1>
-<p align="center"><strong>Seeking a Data Analyst or Business Intelligence internship</strong></p>
+
 
 I use SQL, Python, and Power BI to explore questions like these: What drove a change in sales? Which customers kept coming back? Why did a card payment fail?
 
